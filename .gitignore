@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+*.ckpt
+*.npz
+*.out
+*.err
+logs/
+ckpts/
+results/
+.DS_Store
